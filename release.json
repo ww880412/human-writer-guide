@@ -1,20 +1,20 @@
 {
   "name": "human-writer",
-  "version": "0.4.2",
-  "date": "2026-10-23",
+  "version": "0.4.3",
+  "date": "2026-12-20",
   "host": "Codex",
   "distributionRevision": 1,
-  "distributionDate": "2026-10-23",
-  "publicReadmeSha256": "2643318369cd18bc48902bfeb838918dee780e6e2837214bdcc354e0c629ed02",
+  "distributionDate": "2026-12-20",
+  "publicReadmeSha256": "7df3f9f3f1ddfea918b50d8e18b14d640cbbed5ead0432d5c5db592e83f77c64",
   "download": "downloads/human-writer-codex.zip",
-  "sha256": "a2d77d0174c7c700a25b1bd6422ea8e3d37e6a0df810460e238fc829f580e36d",
-  "packageFiles": 177,
-  "packageManifestSha256": "b9db1c280503bb8e38cc8dc495660e549959ce35772bb44914636a35e8971285",
+  "sha256": "0bd1544f8fddeafa53a9ad6e1ee7b5cb24c098f2193782d2ff270e7f18766f41",
+  "packageFiles": 179,
+  "packageManifestSha256": "a104845c8a6d2776f438815130bd7c5791ef0d25721823b75e21a21a08134756",
   "siteFiles": {
-    "release.html": "b8eba5dd6aa8646a02e61683704542549fc189fc0e480e41d9078c49dbc01726",
-    "index.html": "0673f9f07e3d40b639bd89c6baaed6825ed0513230ec401b70f0fd5b8ac4d4c9",
-    "guide.html": "1a6997b4e5df8eafa571cf4b2eda6c668f2c85d610420605f15411a8a6cdc458",
-    "architecture.html": "094c55ce34ebacc804c5930cd98b1c6aeb388d7dc85388406db27d2176229806",
+    "release.html": "893fc31c94d12aca16f7736a615c35398cf81911be458e7ffd471d023922777f",
+    "index.html": "f56394a9ea3fbe46941423b5f69ecc38ac75b386bd75dc7088f7a4156dbc59b3",
+    "guide.html": "80740f2f71bbba38bc8b88a8ecc580e219d8ac2f468e311dd21c85cb6dd08f2e",
+    "architecture.html": "58318a0b99b90f7b6ae24c36086594f53d88117693ea1b33523e26cbc0d76d10",
     "styles.css": "b275bfbe621c7065a8edfb5fda0b8530eaa925051e9ceb6deba0fdaca92871bf",
     "site.js": "d3e0ce95765dcb381eea9bf55fe7e6e5bfd78d623cfa8b9444b354d639e48c5c",
     "favicon.svg": "95816dead7383a997a69028ed7bce928211c3b200e191a147d444a136797268c",
@@ -28,25 +28,15 @@
     "panels/usage.json": "715f4351728deb0b9a5b9a1a94d395e4a3f99a033b1721404f47044c64067d8a"
   },
   "sdk": {
-    "sdkVersion": "0.5.0",
+    "sdkVersion": "0.6.6",
     "sourceRepo": "https://github.com/ww880412/matt-pocock-plugins",
-    "sourceCommit": "5cce5bae103ab194b2b94ed58aecf0a2ccb84c80",
-    "manifestSha256": "0bc17f066187887cb69915fac05df67dd4da4ad50138d58213f24cf8d3511bcf",
+    "sourceCommit": "41a568d107127320cad6fe1e7ab1c66f13a161e4",
+    "manifestSha256": "d542106b920106d7f7204bad4dcc32a04b9d3342d1ea7749f51518c764a3c491",
     "minimumStateReader": "0.2.0",
-    "checkedNodeVersion": "24.13.0",
-    "maintenance": {
-      "id": "hw-native-reply-whitespace-20261012",
-      "upstreamFixCommit": "5fbf9e3c555e28772dcb48d34a4e7f47f9254795",
-      "files": {
-        "sdk/adapters/codex-proof.mjs": {
-          "before": "6340f439128845be01dd501d1eecf1ada845e2d62505a138f0519f971308326e",
-          "after": "0288975a2560f8f35d1204d8b5a15343e6f4b0c6a00766417274453ee76b4db1"
-        }
-      }
-    }
+    "checkedNodeVersion": "24.13.0"
   },
   "status": "released",
-  "functionalBaseline": "0.4.2: accepted topic, outline, Word, deck and product-review samples; deck title support and same-data deduplication; product-review layer and rendering-risk rules; prior review/revision flow retained; H-synthetic and specified renders only, native Office and real-user effectiveness unverified",
+  "functionalBaseline": "0.4.3 updates Task State SDK to 0.6.6. Retains 0.4.2: accepted topic, outline, Word, deck and product-review samples; deck title support and same-data deduplication; product-review layer and rendering-risk rules; prior review/revision flow retained; H-synthetic and specified renders only, native Office and real-user effectiveness unverified",
   "pluginSourceMode": "git-ref",
-  "sourceParentCommit": "7bf310621dbdb21053ed9d25b8b00d5cc8220036"
+  "sourceParentCommit": "13b13f7e469d3451b3cdf52c1c4ba83b86ec2c21"
 }
